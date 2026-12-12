@@ -2,7 +2,7 @@ name: Tu dong Deploy PHP
 
 on:
   push:
-    branches: [ "main" ] # Tự chạy mỗi khi có code đẩy lên nhánh main
+    branches: [ "main" ] # Tự chạy mỗi khi có code đẩy lên nhánh main 
 
 jobs:
   deploy-web:
